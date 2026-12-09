@@ -1,32 +1,27 @@
 # Overview
 
-{Important! Do not say in this section that this is college assignment. Talk about what you are trying to accomplish as a software engineer to further your learning.}
+This project is a command-line task manager written in Kotlin. Users can add tasks with a name and description, list tasks, edit a task, and remove a task. Tasks are kept in memory while the program is running.
 
-{Provide a description of the software that you wrote to demonstrate the Kotlin language.}
+I built this project to develop my software engineering skills by practicing Kotlin in a working application. It helped me learn to use Kotlin data classes, classes, functions, mutable lists, nullability, loops, and `when` expressions.
 
-{Describe your purpose for writing this software.}
+The demonstration shows the task manager running and walks through the `Task` data class, the `TaskManager`, the main menu, and the task operations.
 
-{Provide a link to your YouTube demonstration. It should be a 4-5 minute demo of the software running and a walkthrough of the code. Focus should be on sharing what you learned about the language syntax.}
-
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/OcZr6yeGMfE)
 
 # Development Environment
 
-{Describe the tools that you used to develop the software}
+The project is set up as a Kotlin/JVM application and uses Maven to build it. The Maven configuration specifies Kotlin 2.4.21 and targets JVM 1.8.
 
-{Describe the programming language that you used and any libraries.}
+The application uses the Kotlin standard library. The Maven configuration also includes Kotlin test and JUnit 5 dependencies for testing.
 
 # Useful Websites
 
-{Make a list of websites that you found helpful in this project}
-
-- [Web Site Name](http://url.link.goes.here)
-- [Web Site Name](http://url.link.goes.here)
+- [Kotlin Official Website](https://kotlinlang.org/)
+- [Kotlin (programming language) — Wikipedia](https://en.wikipedia.org/wiki/Kotlin_(programming_language))
+- [Full 2025 Kotlin Crash Course for Beginners — Philipp Lackner](https://www.youtube.com/watch?v=dzUc9vrsldM&t=1810s)
 
 # Future Work
 
-{Make a list of things that you need to fix, improve, and add in the future.}
-
-- Item 1
-- Item 2
-- Item 3
+- Save tasks to a file so they remain available after the program closes.
+- Add automated tests for task creation, editing, removal, and invalid task indexes.
+- Make console input and cancellation behavior more consistent.

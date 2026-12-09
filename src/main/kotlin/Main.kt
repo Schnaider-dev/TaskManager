@@ -2,6 +2,8 @@ import org.example.Task
 import org.example.TaskManager
 
 var flashMessage : String? = null
+
+/** Runs the interactive task manager menu until the user chooses to quit. */
 fun main() {
     var isRunning = true
 
@@ -171,6 +173,7 @@ fun main() {
    } while (isRunning)
 }
 
+/** Prints the numbered options available in the main menu. */
 fun showMenu() {
     val menu : List<String> = listOf("Add Task", "List Tasks", "Edit Task", "Remove Task", "Quit")
     println("TASK MANAGER")
@@ -179,6 +182,7 @@ fun showMenu() {
     }
 }
 
+/** Displays the pending flash message, waits for acknowledgement, and clears it. */
 fun showFlashMessage() {
     println(flashMessage)
     println()
@@ -188,6 +192,7 @@ fun showFlashMessage() {
     clearTerminal()
 }
 
+/** Clears the terminal using ANSI escape sequences. */
 fun clearTerminal() {
     print("\u001B[2J\u001B[H")
     System.out.flush()
